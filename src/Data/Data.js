@@ -9,10 +9,6 @@ import {
   UilMoneyWithdrawal
 } from "@iconscout/react-unicons";
 
-// import { UilUsdSquare, UilMoneyWithdrawal } from "@iconscout/react-unicons";
-// import { keyboard } from "@testing-library/user-event/dist/keyboard";
-
-
 import img1 from "../imgs/img1.png";
 import img2 from "../imgs/img2.png";
 import img3 from "../imgs/img3.png";
